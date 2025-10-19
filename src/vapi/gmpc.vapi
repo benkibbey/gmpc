@@ -6,7 +6,7 @@ namespace Gmpc {
     [CCode (cname="browsers_metadata")]
     static Gmpc.Browsers.Metadata browsers_metadata;
 
-    [CCode (cname="tag2_browser_update_orientation")]
+    [CCode (cname="tag2_browser_update_orientation", cheader_filename="browsers/playlist3-tag2-browser.h")]
     static void tag2_browser_update_orientation();
 
     [CCode (cname="paned_size_group", cheader_filename="plugin.h")]
@@ -376,7 +376,7 @@ namespace Gmpc {
         }
 
         namespace Find {
-            [CCode (cname="pl3_find2_ec_database")]
+            [CCode (cname="pl3_find2_ec_database",cheader_filename="browsers/playlist3-find2-browser.h")]
             public void query_database(void *user_data, string query);
         }
 
@@ -395,7 +395,7 @@ namespace Gmpc {
         
 
             public delegate void Callback (Gtk.MenuItem item);
-            [CCode (cname="playlist_editor_right_mouse")]
+            [CCode (cname="playlist_editor_right_mouse",cheader_filename="browsers/playlist3-playlist-editor.h")]
             public void right_mouse(Gtk.Menu menu, Callback cb);
         }
     }
@@ -404,7 +404,7 @@ namespace Gmpc {
         [CCode (cname="playlist3_get_category_tree_view")]
         public unowned Gtk.TreeView get_category_tree_view();
 
-        [CCode (cname="main_window_add_status_icon")]
+        [CCode (cname="main_window_add_status_icon",cheader_filename="GUI/status_icon.h")]
         public void add_status_icon(Gtk.Widget widget);
 
         [CCode (cname="pl3_update_go_menu",cheader_filename="plugin.h")]
@@ -479,12 +479,13 @@ namespace Gmpc {
         [CCode (cname="submenu_for_song")]
         public void submenu_for_song(Gtk.Widget menu, MPD.Song song);
 
-        [CCode (cname="connection_set_current_profile")]
+        [CCode (cname="connection_set_current_profile",cheader_filename="Tools/mpdinteraction.h")]
         public void set_current_profile(string id);
 
-		[CCode (cname="connect_to_mpd")]
-		public void connect();
-        [CCode (cname="disconnect_from_mpd")]
+	[CCode (cname="connect_to_mpd",cheader_filename="Tools/mpdinteraction.h")]
+	public void connect();
+
+        [CCode (cname="disconnect_from_mpd",cheader_filename="Tools/mpdinteraction.h")]
         public void disconnect();
     }
 

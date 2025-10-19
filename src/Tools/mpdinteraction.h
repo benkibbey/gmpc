@@ -19,6 +19,10 @@
 
 #ifndef __MPDINTERACTION_H__
 #define __MPDINTERACTION_H__
+
+#include "plugin.h"
+extern gmpcPlugin server_plug;
+
 int play_song(void);
 int pause_song(void);
 int real_play_song(void);
@@ -46,7 +50,6 @@ void volume_unmute(void);
 void volume_toggle_mute(void);
 int update_mpd_status(void);
 
-extern gmpcPlugin server_plug;
 /**
  * Connection stuff
  */
