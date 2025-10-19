@@ -34,6 +34,7 @@
 #include "GUI/status_icon.h"
 #include "GUI/title_header.h"
 #include "GUI/control_window.h"
+#include "pixbuf-cache.h"
 
 #define ALBUM_SIZE 42
 
@@ -1228,7 +1229,7 @@ void create_playlist3(void)
     TEC("Setup extra playlist")
 
     // Add window to GtkApplication.
-    gtk_application_add_window(gmpc_application, playlist3_get_window());
+    gtk_application_add_window(gmpc_application, GTK_WINDOW(playlist3_get_window()));
 }
 
 

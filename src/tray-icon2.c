@@ -1140,7 +1140,8 @@ static void update_popup_settings(void)
             libnotify_plugin.get_enabled());
 
 #else
-    gtk_widget_hide(gtk_builder_get_object(tray_icon2_preferences_xml, "frame_libnotify"));
+    GtkBuilder *w = tray_icon2_preferences_xml;
+    gtk_widget_hide(GTK_WIDGET(gtk_builder_get_object(w, "frame_libnotify")));
 #endif
 }
 

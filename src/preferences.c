@@ -28,7 +28,6 @@
 
 #define LOG_DOMAIN "Preferences"
 #define PLUGIN_STATS -200
-void preferences_show_pref_window(int plugin_id);
 static void plugin_stats_construct(GtkWidget *);
 static void plugin_stats_destroy(GtkWidget *);
 GtkBuilder *plugin_stat_xml = NULL;

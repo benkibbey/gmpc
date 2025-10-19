@@ -199,7 +199,7 @@ class Gmpc:MetaImage from Gtk:Event:Box{
         return FALSE;
     }
 
-    override (Gtk:Widget)
+    private
     GtkSizeRequestMode get_request_mode(self)
     {
         if(self->squared) {
@@ -207,7 +207,7 @@ class Gmpc:MetaImage from Gtk:Event:Box{
         }
         return gtk_widget_get_request_mode(self->_priv->image);
     }
-    override (Gtk:Widget)
+    private
     void get_preferred_height(self,int *min_height, int *nat_height)
     {
         if(self->squared) {
@@ -218,7 +218,7 @@ class Gmpc:MetaImage from Gtk:Event:Box{
         }
     }
 
-    override (Gtk:Widget)
+    private
     void get_preferred_width(self,int *min_width, int *nat_width)
     {
         if(self->squared) {
